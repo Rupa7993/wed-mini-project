@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Venna Rupa Reddy — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="#home" class="logo">VR<span>.</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <p class="eyebrow">Hello, I'm</p>
+    <h1>Venna Rupa Reddy</h1>
+    <h2>Web Developer &amp; Designer</h2>
+    <p class="lead">I build clean, fast and friendly websites that people enjoy using.</p>
+    <div class="buttons">
+      <a href="#projects" class="btn primary">View My Work</a>
+      <a href="#contact" class="btn outline">Get in Touch</a>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <h3 class="title">About Me</h3>
+    <div class="about-grid">
+      <div class="avatar">VR</div>
+      <p>I'm a passionate developer who loves turning ideas into real products. I enjoy learning new technologies, solving problems and designing simple, beautiful interfaces. When I'm not coding, you'll find me reading, sketching or exploring new places.</p>
+    </div>
+  </section>
+
+  <section id="skills" class="section alt">
+    <h3 class="title">Skills</h3>
+    <div class="skills">
+      <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span>
+      <span>Python</span><span>Java</span><span>SQL</span><span>Git</span><span>UI Design</span>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <h3 class="title">Projects</h3>
+    <div class="cards">
+      <article class="card"><h4>Weather App</h4><p>Live weather forecasts for any city with a clean, simple layout.</p><a href="#">View Project →</a></article>
+      <article class="card"><h4>To-Do Manager</h4><p>Organize daily tasks with categories, due dates and progress tracking.</p><a href="#">View Project →</a></article>
+      <article class="card"><h4>E-Commerce Store</h4><p>An online shop with product listings, cart and checkout pages.</p><a href="#">View Project →</a></article>
+    </div>
+  </section>
+
+  <section id="contact" class="section alt">
+    <h3 class="title">Contact Me</h3>
+    <form class="contact" onsubmit="event.preventDefault(); alert('Thank you! Your message has been sent.'); this.reset();">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn primary">Send Message</button>
+    </form>
+    <div class="socials">
+      <a href="mailto:you@example.com">Email</a>
+      <a href="https://github.com/" target="_blank">GitHub</a>
+      <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+    </div>
+  </section>
+
+  <footer>© 2026 Venna Rupa Reddy. All rights reserved.</footer>
+</body>
+</html>
